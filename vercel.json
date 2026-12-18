@@ -1,5 +1,6 @@
 {
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" }
+  "routes": [
+    { "src": "/api(/.*)?", "status": 410, "headers": { "Cache-Control": "no-store" } },
+    { "handle": "filesystem" }
   ]
 }
